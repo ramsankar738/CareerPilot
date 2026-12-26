@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://careerpilot-backend-bu5m.onrender.com/api/:path*"
+    }
+  ]
+}
